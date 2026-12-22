@@ -1,0 +1,6 @@
+numpy>=1.26,<2.4
+pandas>=2.2,<3
+opencv-python-headless>=4.10,<5
+streamlit>=1.40,<2
+ai-edge-litert>=2.0,<3
+altair>=5.4,<7
